@@ -4,6 +4,11 @@ In this wiki, you'll find the information about how to install UConsole to your 
 
 ## Contents Page
 
-* How to install UConsole to your Unity Project
-* Features which UConsole has to offer
-* Custom Scripts with UConsole
+### [[Features]]
+Features will explain some of the things which you can do with UConsole and how it might help you with your project.
+
+### [[Installing]]
+Installing with take you though a step by step process of how to install UConsole to your Unity project.
+
+### [[API]]
+API will go though the things which you can do inside of your code to add custom features to your UConsole.
